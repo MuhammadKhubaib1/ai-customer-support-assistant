@@ -43,7 +43,8 @@ python app.py
 
 **Demo**
 
-![Chat UI](assets/chat-ui.png)
+![Chat UI](assets/response.png)
+![Chat UI](assets/UI.png)
 
 **Author**
 Muhammad Khubaib Malik
